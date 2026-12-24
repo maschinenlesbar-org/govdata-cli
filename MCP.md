@@ -145,7 +145,7 @@ to change (one over 5000 characters loses its middle, never its end, where the r
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/govdata-cli/blob/main/LICENSING.md)).
 Data: GovData's catalogue metadata are under the Datenlizenz Deutschland – Zero – Version 2.0
 (https://www.govdata.de/dl-de/zero-2-0): free to use, commercially too, no attribution required

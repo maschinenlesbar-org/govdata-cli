@@ -1,0 +1,15 @@
+{
+  "repo": "govdata-cli",
+  "bin": "govdata",
+  "example": "govdata search Haushalt --rows 5",
+  "de": {
+    "title": "Offene Datensätze von Bund, Ländern und Kommunen",
+    "by": "GovData",
+    "text": "`govdata` sucht Datensätze im Datenportal GovData und zeigt ihre Beschreibung und die Adressen der Dateien."
+  },
+  "en": {
+    "title": "Open datasets of federal, state and local government",
+    "by": "GovData",
+    "text": "`govdata` finds datasets in the GovData portal and shows their description and the addresses of the files."
+  }
+}

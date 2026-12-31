@@ -612,7 +612,7 @@ GitHub Actions workflows under `.github/workflows/`:
   Publishing** (no stored `NPM_TOKEN`) with provenance and both images to ghcr.io, each checked
   first against the immutable release and the provenance `release.yml` signed.
 - **docs.yml** — build the project website (`site/`, English and German) with the TypeDoc API docs
-  under `/api/`, and deploy both to GitHub Pages on each `v*` tag.
+  under `/api/`, and deploy both to GitHub Pages on each `v*` tag, and when `site/` changes on `main`.
   TypeDoc runs from the isolated, lockfile-pinned `tools/docs/` toolchain because it
   needs the TypeScript 6 compiler API, which TypeScript 7 no longer ships; locally,
   run `npm ci --prefix tools/docs` once before `npm run docs`.

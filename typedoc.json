@@ -1,0 +1,6 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "navigationLinks": {
+    "Back to govdata": "https://maschinenlesbar.org/govdata-cli/"
+  }
+}
